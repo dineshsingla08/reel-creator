@@ -1,0 +1,28 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated audio, captions, and renders (large / ephemeral media)
+export/*.mp4
+export/*.mov
+export/*.webm
+raw_videos/*.mp4
+raw_videos/*.mov
+raw_videos/*.webm
+style_reference/*.mp4
+style_reference/*.mov
+style_reference/*.webm
+scripts/voiceover.mp3
+scripts/voiceover.wav
+scripts/captions.json
+
+# HyperFrames temporary caches & preview artifacts
+.hyperframes/
+node_modules/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.log
